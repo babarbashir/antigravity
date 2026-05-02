@@ -24,7 +24,7 @@ I have successfully built a full-stack, premium Todo List web application as req
 To test and use the application locally on your machine, simply open your terminal and run:
 
 ```bash
-cd /Users/babarbashir/ag-project1
+cd /Users/{Project Folder}/ag-project1
 source venv/bin/activate
 uvicorn app:app --reload
 ```
